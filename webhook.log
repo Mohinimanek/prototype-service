@@ -1,0 +1,588 @@
+2026-07-14 19:44:43,896 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-14 19:44:43,900 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-14 19:44:43,903 - INFO -  * Restarting with stat
+2026-07-14 19:44:44,456 - WARNING -  * Debugger is active!
+2026-07-14 19:44:44,461 - INFO -  * Debugger PIN: 934-840-153
+2026-07-14 19:48:00,618 - INFO - Webhook Received:{'name': 'Mohini', 'message': 'Hello Mentor'}
+2026-07-14 19:48:00,619 - INFO - 127.0.0.1 - - [14/Jul/2026 19:48:00] "POST /webhook HTTP/1.1" 200 -
+2026-07-15 18:55:55,465 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-15 18:55:55,466 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-15 18:55:55,469 - INFO -  * Restarting with stat
+2026-07-15 18:55:56,263 - WARNING -  * Debugger is active!
+2026-07-15 18:55:56,271 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 14:05:27,388 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-20 14:05:27,396 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-20 14:05:27,429 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:05:29,345 - WARNING -  * Debugger is active!
+2026-07-20 14:05:29,362 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:05:40,370 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\config.py', reloading
+2026-07-20 14:05:40,399 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\logger.py', reloading
+2026-07-20 14:05:40,414 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\send_message.py', reloading
+2026-07-20 14:05:41,158 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:05:42,101 - WARNING -  * Debugger is active!
+2026-07-20 14:05:42,107 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:05:49,438 - INFO - 127.0.0.1 - - [20/Jul/2026 14:05:49] "GET / HTTP/1.1" 200 -
+2026-07-20 14:05:49,656 - INFO - 127.0.0.1 - - [20/Jul/2026 14:05:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-20 14:06:03,458 - INFO - Webhook Received:{'name': 'Mohini', 'message': 'Hello Mentor'}
+2026-07-20 14:06:03,463 - INFO - 127.0.0.1 - - [20/Jul/2026 14:06:03] "POST /webhook HTTP/1.1" 200 -
+2026-07-20 14:06:06,484 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\venv\\Lib\\site-packages\\colorama\\tests\\__init__.py', reloading
+2026-07-20 14:06:07,371 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:06:07,918 - WARNING -  * Debugger is active!
+2026-07-20 14:06:07,924 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:09:36,819 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__init', reloading
+2026-07-20 14:09:36,820 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__init__.py', reloading
+2026-07-20 14:09:38,094 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:09:39,499 - WARNING -  * Debugger is active!
+2026-07-20 14:09:39,505 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:09:39,617 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__init__.py', reloading
+2026-07-20 14:09:40,620 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:09:41,178 - WARNING -  * Debugger is active!
+2026-07-20 14:09:41,183 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:10:03,722 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__init__.py', reloading
+2026-07-20 14:10:03,723 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__nit_.py', reloading
+2026-07-20 14:10:04,491 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:10:05,333 - WARNING -  * Debugger is active!
+2026-07-20 14:10:05,338 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:10:06,906 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__nit_.py', reloading
+2026-07-20 14:10:06,907 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__nit_.py', reloading
+2026-07-20 14:10:07,485 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:10:08,035 - WARNING -  * Debugger is active!
+2026-07-20 14:10:08,039 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:11:24,904 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__nit_.py', reloading
+2026-07-20 14:11:24,907 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__init__.py', reloading
+2026-07-20 14:11:25,700 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:11:26,730 - WARNING -  * Debugger is active!
+2026-07-20 14:11:26,735 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:11:28,696 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__init__.py', reloading
+2026-07-20 14:11:28,697 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__init__.py', reloading
+2026-07-20 14:11:28,878 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:11:29,558 - WARNING -  * Debugger is active!
+2026-07-20 14:11:29,564 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:13:12,870 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__init__.py', reloading
+2026-07-20 14:13:13,064 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:13:13,745 - WARNING -  * Debugger is active!
+2026-07-20 14:13:13,750 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:13:14,293 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\__init__.py', reloading
+2026-07-20 14:13:14,866 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:13:15,390 - WARNING -  * Debugger is active!
+2026-07-20 14:13:15,395 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:13:38,191 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:13:38,589 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:13:39,257 - WARNING -  * Debugger is active!
+2026-07-20 14:13:39,263 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:13:39,955 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:13:40,455 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:13:41,193 - WARNING -  * Debugger is active!
+2026-07-20 14:13:41,200 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:14:16,896 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:17,729 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:14:18,660 - WARNING -  * Debugger is active!
+2026-07-20 14:14:18,669 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:14:20,671 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:20,677 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:20,800 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:14:21,352 - WARNING -  * Debugger is active!
+2026-07-20 14:14:21,357 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:14:22,120 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:22,121 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:22,482 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:14:23,107 - WARNING -  * Debugger is active!
+2026-07-20 14:14:23,112 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:14:43,012 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:43,014 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:43,014 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:43,359 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:14:44,185 - WARNING -  * Debugger is active!
+2026-07-20 14:14:44,195 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:14:44,546 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:44,548 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:45,340 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:14:45,888 - WARNING -  * Debugger is active!
+2026-07-20 14:14:45,894 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:14:57,372 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:57,376 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:57,378 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:14:58,086 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:14:58,993 - WARNING -  * Debugger is active!
+2026-07-20 14:14:58,998 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:15:09,088 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:09,096 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:10,162 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:15:10,967 - WARNING -  * Debugger is active!
+2026-07-20 14:15:10,973 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:15:11,870 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:12,115 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:15:12,969 - WARNING -  * Debugger is active!
+2026-07-20 14:15:12,975 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:15:14,169 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:14,173 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:15,139 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:15:15,813 - WARNING -  * Debugger is active!
+2026-07-20 14:15:15,818 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:15:40,053 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:40,056 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:41,096 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:15:41,904 - WARNING -  * Debugger is active!
+2026-07-20 14:15:41,910 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:15:42,625 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:42,629 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:43,041 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:15:43,752 - WARNING -  * Debugger is active!
+2026-07-20 14:15:43,761 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:15:44,318 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:44,320 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:44,910 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:15:45,830 - WARNING -  * Debugger is active!
+2026-07-20 14:15:45,835 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:15:54,433 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:54,434 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:54,435 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:55,057 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:15:55,681 - WARNING -  * Debugger is active!
+2026-07-20 14:15:55,686 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:15:56,357 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:15:56,797 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:15:57,484 - WARNING -  * Debugger is active!
+2026-07-20 14:15:57,489 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:16:18,743 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:16:19,649 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:16:20,359 - WARNING -  * Debugger is active!
+2026-07-20 14:16:20,365 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:24:24,734 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\venv\\Lib\\site-packages\\flask\\__init__.py', reloading
+2026-07-20 14:24:24,787 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\venv\\Lib\\site-packages\\flask\\app.py', reloading
+2026-07-20 14:24:24,902 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\venv\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2026-07-20 14:24:24,953 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\venv\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2026-07-20 14:24:25,009 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\venv\\Lib\\site-packages\\flask\\globals.py', reloading
+2026-07-20 14:24:25,027 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\venv\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2026-07-20 14:24:25,167 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:24:26,108 - WARNING -  * Debugger is active!
+2026-07-20 14:24:26,114 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:24:39,683 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-20 14:24:39,685 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-20 14:24:40,294 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:24:40,998 - WARNING -  * Debugger is active!
+2026-07-20 14:24:41,007 - INFO -  * Debugger PIN: 117-525-790
+2026-07-20 14:25:10,252 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-20 14:25:10,255 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-20 14:25:11,267 - INFO -  * Restarting with watchdog (windowsapi)
+2026-07-20 14:30:01,409 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-20 14:30:01,409 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-20 14:30:01,412 - INFO -  * Restarting with stat
+2026-07-20 14:30:01,987 - WARNING -  * Debugger is active!
+2026-07-20 14:30:01,992 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 14:30:53,729 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:30:53,778 - INFO -  * Restarting with stat
+2026-07-20 14:30:54,682 - WARNING -  * Debugger is active!
+2026-07-20 14:30:54,688 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 14:30:56,904 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 14:30:56,963 - INFO -  * Restarting with stat
+2026-07-20 15:03:02,959 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-20 15:03:02,960 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-20 15:03:02,963 - INFO -  * Restarting with stat
+2026-07-20 15:03:03,565 - WARNING -  * Debugger is active!
+2026-07-20 15:03:03,574 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 15:03:08,704 - INFO - Webhook Received:{'name': 'Mohini', 'message': 'Hello Mentor'}
+2026-07-20 15:03:08,704 - INFO - 127.0.0.1 - - [20/Jul/2026 15:03:08] "POST /webhook HTTP/1.1" 200 -
+2026-07-20 15:10:53,520 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 15:10:53,587 - INFO -  * Restarting with stat
+2026-07-20 15:10:54,331 - WARNING -  * Debugger is active!
+2026-07-20 15:10:54,338 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 15:10:57,578 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-20 15:10:57,629 - INFO -  * Restarting with stat
+2026-07-20 15:23:38,148 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-20 15:23:38,149 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-20 15:23:38,152 - INFO -  * Restarting with stat
+2026-07-20 15:23:38,687 - WARNING -  * Debugger is active!
+2026-07-20 15:23:38,693 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 15:24:07,497 - INFO - 127.0.0.1 - - [20/Jul/2026 15:24:07] "GET /webhooks HTTP/1.1" 200 -
+2026-07-20 19:08:36,664 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:08:36,931 - INFO -  * Restarting with stat
+2026-07-20 19:08:37,811 - WARNING -  * Debugger is active!
+2026-07-20 19:08:37,819 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:08:39,045 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:08:39,310 - INFO -  * Restarting with stat
+2026-07-20 19:08:40,186 - WARNING -  * Debugger is active!
+2026-07-20 19:08:40,192 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:08:41,394 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:08:41,477 - INFO -  * Restarting with stat
+2026-07-20 19:08:42,308 - WARNING -  * Debugger is active!
+2026-07-20 19:08:42,318 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:08:43,573 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:08:43,717 - INFO -  * Restarting with stat
+2026-07-20 19:08:45,053 - WARNING -  * Debugger is active!
+2026-07-20 19:08:45,060 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:08:47,360 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:08:47,455 - INFO -  * Restarting with stat
+2026-07-20 19:08:48,151 - WARNING -  * Debugger is active!
+2026-07-20 19:08:48,157 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:08:50,455 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:08:50,528 - INFO -  * Restarting with stat
+2026-07-20 19:08:51,238 - WARNING -  * Debugger is active!
+2026-07-20 19:08:51,244 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:08:52,468 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:08:52,594 - INFO -  * Restarting with stat
+2026-07-20 19:08:53,479 - WARNING -  * Debugger is active!
+2026-07-20 19:08:53,485 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:08:57,832 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:08:57,882 - INFO -  * Restarting with stat
+2026-07-20 19:08:58,933 - WARNING -  * Debugger is active!
+2026-07-20 19:08:58,938 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:01,155 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:01,252 - INFO -  * Restarting with stat
+2026-07-20 19:09:01,917 - WARNING -  * Debugger is active!
+2026-07-20 19:09:01,923 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:03,093 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:03,207 - INFO -  * Restarting with stat
+2026-07-20 19:09:04,023 - WARNING -  * Debugger is active!
+2026-07-20 19:09:04,030 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:07,321 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:07,387 - INFO -  * Restarting with stat
+2026-07-20 19:09:08,459 - WARNING -  * Debugger is active!
+2026-07-20 19:09:08,465 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:10,726 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:10,832 - INFO -  * Restarting with stat
+2026-07-20 19:09:11,511 - WARNING -  * Debugger is active!
+2026-07-20 19:09:11,517 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:17,004 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:17,074 - INFO -  * Restarting with stat
+2026-07-20 19:09:18,090 - WARNING -  * Debugger is active!
+2026-07-20 19:09:18,096 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:20,426 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:20,494 - INFO -  * Restarting with stat
+2026-07-20 19:09:21,211 - WARNING -  * Debugger is active!
+2026-07-20 19:09:21,221 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:25,694 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:25,761 - INFO -  * Restarting with stat
+2026-07-20 19:09:26,664 - WARNING -  * Debugger is active!
+2026-07-20 19:09:26,670 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:27,862 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:27,989 - INFO -  * Restarting with stat
+2026-07-20 19:09:28,963 - WARNING -  * Debugger is active!
+2026-07-20 19:09:28,970 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:32,299 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:32,362 - INFO -  * Restarting with stat
+2026-07-20 19:09:33,358 - WARNING -  * Debugger is active!
+2026-07-20 19:09:33,364 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:36,753 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:36,816 - INFO -  * Restarting with stat
+2026-07-20 19:09:37,832 - WARNING -  * Debugger is active!
+2026-07-20 19:09:37,843 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:41,209 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:41,268 - INFO -  * Restarting with stat
+2026-07-20 19:09:42,190 - WARNING -  * Debugger is active!
+2026-07-20 19:09:42,198 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:43,438 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:43,540 - INFO -  * Restarting with stat
+2026-07-20 19:09:44,348 - WARNING -  * Debugger is active!
+2026-07-20 19:09:44,354 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:50,043 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:50,134 - INFO -  * Restarting with stat
+2026-07-20 19:09:50,847 - WARNING -  * Debugger is active!
+2026-07-20 19:09:50,858 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:55,458 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:55,529 - INFO -  * Restarting with stat
+2026-07-20 19:09:56,254 - WARNING -  * Debugger is active!
+2026-07-20 19:09:56,260 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:09:58,552 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:09:58,720 - INFO -  * Restarting with stat
+2026-07-20 19:09:59,595 - WARNING -  * Debugger is active!
+2026-07-20 19:09:59,601 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:00,789 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:00,861 - INFO -  * Restarting with stat
+2026-07-20 19:10:01,565 - WARNING -  * Debugger is active!
+2026-07-20 19:10:01,570 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:02,777 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:02,867 - INFO -  * Restarting with stat
+2026-07-20 19:10:03,649 - WARNING -  * Debugger is active!
+2026-07-20 19:10:03,655 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:05,900 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:06,000 - INFO -  * Restarting with stat
+2026-07-20 19:10:06,645 - WARNING -  * Debugger is active!
+2026-07-20 19:10:06,651 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:07,775 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:07,829 - INFO -  * Restarting with stat
+2026-07-20 19:10:08,460 - WARNING -  * Debugger is active!
+2026-07-20 19:10:08,466 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:09,627 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:09,735 - INFO -  * Restarting with stat
+2026-07-20 19:10:10,803 - WARNING -  * Debugger is active!
+2026-07-20 19:10:10,810 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:14,140 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:14,268 - INFO -  * Restarting with stat
+2026-07-20 19:10:15,034 - WARNING -  * Debugger is active!
+2026-07-20 19:10:15,040 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:19,589 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:19,650 - INFO -  * Restarting with stat
+2026-07-20 19:10:20,431 - WARNING -  * Debugger is active!
+2026-07-20 19:10:20,438 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:26,137 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:26,221 - INFO -  * Restarting with stat
+2026-07-20 19:10:27,075 - WARNING -  * Debugger is active!
+2026-07-20 19:10:27,082 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:29,304 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:29,370 - INFO -  * Restarting with stat
+2026-07-20 19:10:29,983 - WARNING -  * Debugger is active!
+2026-07-20 19:10:29,990 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:32,261 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:32,311 - INFO -  * Restarting with stat
+2026-07-20 19:10:32,925 - WARNING -  * Debugger is active!
+2026-07-20 19:10:32,930 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:36,462 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:36,621 - INFO -  * Restarting with stat
+2026-07-20 19:10:37,247 - WARNING -  * Debugger is active!
+2026-07-20 19:10:37,253 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:40,610 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:40,718 - INFO -  * Restarting with stat
+2026-07-20 19:10:41,769 - WARNING -  * Debugger is active!
+2026-07-20 19:10:41,774 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:42,948 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:43,074 - INFO -  * Restarting with stat
+2026-07-20 19:10:43,846 - WARNING -  * Debugger is active!
+2026-07-20 19:10:43,852 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:45,189 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:45,269 - INFO -  * Restarting with stat
+2026-07-20 19:10:45,877 - WARNING -  * Debugger is active!
+2026-07-20 19:10:45,883 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:49,199 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:49,249 - INFO -  * Restarting with stat
+2026-07-20 19:10:50,057 - WARNING -  * Debugger is active!
+2026-07-20 19:10:50,064 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:53,360 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:53,418 - INFO -  * Restarting with stat
+2026-07-20 19:10:54,209 - WARNING -  * Debugger is active!
+2026-07-20 19:10:54,215 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:56,503 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:56,564 - INFO -  * Restarting with stat
+2026-07-20 19:10:57,440 - WARNING -  * Debugger is active!
+2026-07-20 19:10:57,447 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:10:59,700 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:10:59,799 - INFO -  * Restarting with stat
+2026-07-20 19:11:00,793 - WARNING -  * Debugger is active!
+2026-07-20 19:11:00,800 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:11:04,087 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:11:04,141 - INFO -  * Restarting with stat
+2026-07-20 19:11:04,914 - WARNING -  * Debugger is active!
+2026-07-20 19:11:04,920 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:11:08,223 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:11:08,289 - INFO -  * Restarting with stat
+2026-07-20 19:11:09,277 - WARNING -  * Debugger is active!
+2026-07-20 19:11:09,288 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:11:10,547 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:11:10,623 - INFO -  * Restarting with stat
+2026-07-20 19:11:11,259 - WARNING -  * Debugger is active!
+2026-07-20 19:11:11,268 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:11:13,714 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:11:13,815 - INFO -  * Restarting with stat
+2026-07-20 19:11:14,417 - WARNING -  * Debugger is active!
+2026-07-20 19:11:14,422 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:11:16,712 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:11:16,827 - INFO -  * Restarting with stat
+2026-07-20 19:11:17,653 - WARNING -  * Debugger is active!
+2026-07-20 19:11:17,660 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:11:19,903 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:11:20,002 - INFO -  * Restarting with stat
+2026-07-20 19:11:20,842 - WARNING -  * Debugger is active!
+2026-07-20 19:11:20,847 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:11:36,558 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-20 19:11:36,615 - INFO -  * Restarting with stat
+2026-07-20 19:11:37,347 - WARNING -  * Debugger is active!
+2026-07-20 19:11:37,354 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:11:51,988 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-20 19:11:52,127 - INFO -  * Restarting with stat
+2026-07-20 19:11:52,892 - WARNING -  * Debugger is active!
+2026-07-20 19:11:52,898 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:11:58,424 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-20 19:11:58,484 - INFO -  * Restarting with stat
+2026-07-20 19:18:15,999 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-20 19:18:16,000 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-20 19:18:16,002 - INFO -  * Restarting with stat
+2026-07-20 19:18:17,045 - WARNING -  * Debugger is active!
+2026-07-20 19:18:17,058 - INFO -  * Debugger PIN: 934-840-153
+2026-07-20 19:18:25,208 - INFO - 127.0.0.1 - - [20/Jul/2026 19:18:25] "POST /send-message HTTP/1.1" 200 -
+2026-07-21 18:03:13,530 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-21 18:03:13,536 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 18:03:13,539 - INFO -  * Restarting with stat
+2026-07-21 18:03:14,501 - WARNING -  * Debugger is active!
+2026-07-21 18:03:14,513 - INFO -  * Debugger PIN: 934-840-153
+2026-07-21 18:05:56,723 - INFO - 127.0.0.1 - - [21/Jul/2026 18:05:56] "GET /webhooks HTTP/1.1" 200 -
+2026-07-21 18:07:07,326 - INFO - 127.0.0.1 - - [21/Jul/2026 18:07:07] "GET /webhooks?name=Moini HTTP/1.1" 200 -
+2026-07-21 18:08:03,338 - INFO - 127.0.0.1 - - [21/Jul/2026 18:08:03] "GET /webhooks?name=Mohini HTTP/1.1" 200 -
+2026-07-21 18:32:31,326 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-21 18:32:31,639 - INFO -  * Restarting with stat
+2026-07-21 18:32:33,170 - WARNING -  * Debugger is active!
+2026-07-21 18:32:33,182 - INFO -  * Debugger PIN: 934-840-153
+2026-07-21 18:32:34,693 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-21 18:32:34,878 - INFO -  * Restarting with stat
+2026-07-21 18:47:24,990 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-21 18:47:24,991 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 18:47:24,993 - INFO -  * Restarting with stat
+2026-07-21 18:47:25,842 - WARNING -  * Debugger is active!
+2026-07-21 18:47:25,848 - INFO -  * Debugger PIN: 934-840-153
+2026-07-21 18:48:08,299 - INFO - 127.0.0.1 - - [21/Jul/2026 18:48:08] "[35m[1mDELETE /webhooks/1 HTTP/1.1[0m" 500 -
+2026-07-21 18:52:09,404 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-21 18:52:09,493 - INFO -  * Restarting with stat
+2026-07-21 18:52:10,381 - WARNING -  * Debugger is active!
+2026-07-21 18:52:10,388 - INFO -  * Debugger PIN: 934-840-153
+2026-07-21 18:52:47,157 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\database\\database.py', reloading
+2026-07-21 18:52:47,223 - INFO -  * Restarting with stat
+2026-07-21 18:52:48,005 - WARNING -  * Debugger is active!
+2026-07-21 18:52:48,011 - INFO -  * Debugger PIN: 934-840-153
+2026-07-21 18:53:02,349 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-21 18:53:02,349 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 18:53:02,353 - INFO -  * Restarting with stat
+2026-07-21 18:53:03,233 - WARNING -  * Debugger is active!
+2026-07-21 18:53:03,239 - INFO -  * Debugger PIN: 934-840-153
+2026-07-21 18:53:18,009 - INFO - 127.0.0.1 - - [21/Jul/2026 18:53:18] "DELETE /webhooks/1 HTTP/1.1" 200 -
+2026-07-21 18:57:00,646 - INFO - 127.0.0.1 - - [21/Jul/2026 18:57:00] "GET /webhooks HTTP/1.1" 200 -
+2026-07-22 22:31:34,699 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-22 22:31:34,702 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-22 22:31:34,706 - INFO -  * Restarting with stat
+2026-07-22 22:31:35,541 - WARNING -  * Debugger is active!
+2026-07-22 22:31:35,547 - INFO -  * Debugger PIN: 934-840-153
+2026-07-22 22:34:37,663 - INFO - 127.0.0.1 - - [22/Jul/2026 22:34:37] "[31m[1mPUT /webhooks/1 HTTP/1.1[0m" 400 -
+2026-07-22 22:35:19,325 - INFO - 127.0.0.1 - - [22/Jul/2026 22:35:19] "GET /webhooks HTTP/1.1" 200 -
+2026-07-22 22:38:31,796 - INFO - 127.0.0.1 - - [22/Jul/2026 22:38:31] "[31m[1mPOST /webhooks HTTP/1.1[0m" 405 -
+2026-07-22 22:38:58,615 - INFO - 127.0.0.1 - - [22/Jul/2026 22:38:58] "GET /webhooks HTTP/1.1" 200 -
+2026-07-22 22:40:39,938 - INFO - Webhook Received:{'name': 'Mohini', 'message': 'Hello Mentor'}
+2026-07-22 22:40:39,939 - INFO - 127.0.0.1 - - [22/Jul/2026 22:40:39] "POST /webhook HTTP/1.1" 200 -
+2026-07-22 22:40:47,009 - INFO - 127.0.0.1 - - [22/Jul/2026 22:40:47] "GET /webhooks HTTP/1.1" 200 -
+2026-07-22 22:40:53,281 - INFO - 127.0.0.1 - - [22/Jul/2026 22:40:53] "[31m[1mPUT /webhooks/1 HTTP/1.1[0m" 400 -
+2026-07-22 22:42:09,421 - INFO - 127.0.0.1 - - [22/Jul/2026 22:42:09] "PUT /webhooks/2 HTTP/1.1" 200 -
+2026-07-23 15:40:25,585 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-23 15:40:25,587 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-23 15:40:25,590 - INFO -  * Restarting with stat
+2026-07-23 15:40:26,442 - WARNING -  * Debugger is active!
+2026-07-23 15:40:26,452 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 15:42:09,177 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-23 15:42:09,178 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-23 15:42:09,180 - INFO -  * Restarting with stat
+2026-07-23 15:42:09,891 - WARNING -  * Debugger is active!
+2026-07-23 15:42:09,898 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 15:50:38,490 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-23 15:50:38,562 - INFO -  * Restarting with stat
+2026-07-23 15:50:39,505 - WARNING -  * Debugger is active!
+2026-07-23 15:50:39,510 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 16:07:53,012 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\services\\messaging_service.py', reloading
+2026-07-23 16:07:53,069 - INFO -  * Restarting with stat
+2026-07-23 16:08:47,454 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-23 16:08:47,454 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-23 16:08:47,457 - INFO -  * Restarting with stat
+2026-07-23 16:08:48,201 - WARNING -  * Debugger is active!
+2026-07-23 16:08:48,207 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 16:14:06,238 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\config.py', reloading
+2026-07-23 16:14:06,303 - INFO -  * Restarting with stat
+2026-07-23 16:14:07,304 - WARNING -  * Debugger is active!
+2026-07-23 16:14:07,312 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 16:14:08,507 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\config.py', reloading
+2026-07-23 16:14:08,588 - INFO -  * Restarting with stat
+2026-07-23 16:14:09,459 - WARNING -  * Debugger is active!
+2026-07-23 16:14:09,466 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 16:14:26,023 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\config.py', reloading
+2026-07-23 16:14:26,117 - INFO -  * Restarting with stat
+2026-07-23 16:14:27,154 - WARNING -  * Debugger is active!
+2026-07-23 16:14:27,163 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 16:14:28,342 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\config.py', reloading
+2026-07-23 16:14:28,588 - INFO -  * Restarting with stat
+2026-07-23 18:48:58,084 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-23 18:48:58,096 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-23 18:48:58,101 - INFO -  * Restarting with stat
+2026-07-23 18:48:58,875 - WARNING -  * Debugger is active!
+2026-07-23 18:48:58,885 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 18:50:15,458 - INFO - 127.0.0.1 - - [23/Jul/2026 18:50:15] "[33mPOST /send-message HTTP/1.1[0m" 404 -
+2026-07-23 18:51:45,340 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-23 18:51:45,433 - INFO -  * Restarting with stat
+2026-07-23 18:51:46,292 - WARNING -  * Debugger is active!
+2026-07-23 18:51:46,300 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 18:51:47,561 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-23 18:51:47,619 - INFO -  * Restarting with stat
+2026-07-23 18:51:48,616 - WARNING -  * Debugger is active!
+2026-07-23 18:51:48,622 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 18:51:48,739 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-23 18:51:48,795 - INFO -  * Restarting with stat
+2026-07-23 18:52:12,059 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-23 18:52:12,060 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-23 18:52:12,062 - INFO -  * Restarting with stat
+2026-07-23 18:52:12,752 - WARNING -  * Debugger is active!
+2026-07-23 18:52:12,757 - INFO -  * Debugger PIN: 934-840-153
+2026-07-23 18:52:21,838 - INFO - 127.0.0.1 - - [23/Jul/2026 18:52:21] "POST /send-message HTTP/1.1" 200 -
+2026-07-27 16:13:52,815 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-27 16:13:52,821 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-27 16:13:52,824 - INFO -  * Restarting with stat
+2026-07-27 16:13:53,597 - WARNING -  * Debugger is active!
+2026-07-27 16:13:53,604 - INFO -  * Debugger PIN: 934-840-153
+2026-07-27 16:13:59,332 - INFO - 127.0.0.1 - - [27/Jul/2026 16:13:59] "POST /send-message HTTP/1.1" 200 -
+2026-07-27 16:25:46,987 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-27 16:25:47,133 - INFO -  * Restarting with stat
+2026-07-27 16:25:48,230 - WARNING -  * Debugger is active!
+2026-07-27 16:25:48,235 - INFO -  * Debugger PIN: 934-840-153
+2026-07-27 16:26:23,507 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-27 16:26:23,661 - INFO -  * Restarting with stat
+2026-07-27 16:26:24,602 - WARNING -  * Debugger is active!
+2026-07-27 16:26:24,608 - INFO -  * Debugger PIN: 934-840-153
+2026-07-27 16:26:29,051 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-27 16:26:29,151 - INFO -  * Restarting with stat
+2026-07-27 16:26:30,403 - WARNING -  * Debugger is active!
+2026-07-27 16:26:30,409 - INFO -  * Debugger PIN: 934-840-153
+2026-07-27 16:26:34,963 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-27 16:26:35,059 - INFO -  * Restarting with stat
+2026-07-27 16:39:23,714 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-27 16:39:23,716 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-27 16:39:23,724 - INFO -  * Restarting with stat
+2026-07-27 16:39:24,881 - WARNING -  * Debugger is active!
+2026-07-27 16:39:24,890 - INFO -  * Debugger PIN: 934-840-153
+2026-07-27 16:40:31,622 - INFO -  * Detected change in 'C:\\Users\\DELL\\OneDrive\\Desktop\\prototype-service\\app.py', reloading
+2026-07-27 16:40:31,705 - INFO -  * Restarting with stat
+2026-07-27 16:40:51,570 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-27 16:40:51,570 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-27 16:40:51,573 - INFO -  * Restarting with stat
+2026-07-27 16:40:52,247 - WARNING -  * Debugger is active!
+2026-07-27 16:40:52,252 - INFO -  * Debugger PIN: 934-840-153
+2026-07-27 16:41:59,808 - INFO - 127.0.0.1 - - [27/Jul/2026 16:41:59] "GET / HTTP/1.1" 200 -
+2026-07-27 16:41:59,927 - INFO - 127.0.0.1 - - [27/Jul/2026 16:41:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-27 16:43:36,097 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-27 16:43:36,097 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-27 16:44:11,057 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-27 16:44:11,058 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-27 16:45:08,389 - INFO - 127.0.0.1 - - [27/Jul/2026 16:45:08] "[31m[1mGET /send-message HTTP/1.1[0m" 405 -
+2026-07-27 16:52:03,771 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-27 16:52:03,772 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-27 16:52:12,448 - INFO - 127.0.0.1 - - [27/Jul/2026 16:52:12] "GET /send-message HTTP/1.1" 200 -
+2026-08-10 15:02:32,218 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-10 15:02:32,220 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-10 15:03:24,447 - INFO - 127.0.0.1 - - [10/Aug/2026 15:03:24] "[31m[1mGET /webhook HTTP/1.1[0m" 405 -
+2026-08-10 15:03:24,704 - INFO - 127.0.0.1 - - [10/Aug/2026 15:03:24] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-08-10 15:04:42,824 - INFO - Webhook Received:{'name': 'Mohini', 'message': 'Hello'}
+2026-08-10 15:04:42,826 - INFO - 127.0.0.1 - - [10/Aug/2026 15:04:42] "POST /webhook HTTP/1.1" 200 -
+2026-08-10 15:05:42,717 - INFO - 127.0.0.1 - - [10/Aug/2026 15:05:42] "[31m[1mGET /webhook HTTP/1.1[0m" 405 -
+2026-08-10 15:06:00,301 - INFO - 127.0.0.1 - - [10/Aug/2026 15:06:00] "GET /webhooks HTTP/1.1" 200 -
+2026-08-10 15:06:38,144 - INFO - 127.0.0.1 - - [10/Aug/2026 15:06:38] "GET /webhooks?name=Mohini HTTP/1.1" 200 -
+2026-08-10 15:08:25,198 - INFO - 127.0.0.1 - - [10/Aug/2026 15:08:25] "[31m[1mPUT /webhooks/1 HTTP/1.1[0m" 400 -
+2026-08-10 15:09:18,556 - INFO - 127.0.0.1 - - [10/Aug/2026 15:09:18] "PUT /webhooks/2 HTTP/1.1" 200 -
+2026-08-10 15:09:59,349 - INFO - 127.0.0.1 - - [10/Aug/2026 15:09:59] "GET /webhooks HTTP/1.1" 200 -
+2026-08-10 15:10:44,961 - INFO - 127.0.0.1 - - [10/Aug/2026 15:10:44] "DELETE /webhooks/2 HTTP/1.1" 200 -
+2026-08-10 15:11:24,996 - INFO - 127.0.0.1 - - [10/Aug/2026 15:11:24] "GET /webhooks HTTP/1.1" 200 -
+2026-08-10 15:12:25,100 - INFO - Telegram message sent: {'name': 'Mohini', 'message': 'This is my Phase 4 demo.'}
+2026-08-10 15:12:25,101 - INFO - 127.0.0.1 - - [10/Aug/2026 15:12:25] "POST /send-message HTTP/1.1" 200 -
